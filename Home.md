@@ -1,0 +1,1 @@
+Welcome to the Taiko bot wiki! Here you'll be able to find all information about the bot. For now, there's a list of commands you can use here, but in the future, a breakdown of the pp calculation, among other things, may follow!
